@@ -1,0 +1,267 @@
+{
+  "version": "2026-W18",
+  "phase": "RECOMPOSICIÓN + HYROX PREP",
+  "macros": {
+    "Joseda": {
+      "entreno": { "kcal": 2300, "p": 170, "c": 250, "g": 65 },
+      "suave":   { "kcal": 2000, "p": 145, "c": 170, "g": 55 }
+    },
+    "Irene": {
+      "perdida_grasa": { "kcal": 1400, "p": 120, "c": 130, "g": 40 }
+    }
+  },
+  "plan": {
+    "lun": {
+      "focus": "FUERZA PUSH (GYM)",
+      "diet_Joseda": "entreno",
+      "diet_Irene": "perdida_grasa",
+      "workout": {
+        "type": "STRENGTH · HIPERTROFIA",
+        "title": "Push: Pecho + Hombro + Tríceps",
+        "blocks": [
+          { "label": "DB Floor Press", "content": "4×10-12 @ 14-16kg · excéntrica 3 seg" },
+          { "label": "DB Incline Press", "content": "4×10-12 @ 12-14kg · banco 30°" },
+          { "label": "DB Fly", "content": "3×12-15 @ 8-10kg · estiramiento profundo" },
+          { "label": "DB Seated Press", "content": "4×8-10 @ 12-14kg · estricto" },
+          { "label": "DB Lateral Raise", "content": "3×15-20 @ 6-8kg · drop set última serie" },
+          { "label": "Fondos en barra", "content": "3×8-12 · corporal o +5kg" },
+          { "label": "DB Overhead Tricep Ext", "content": "3×12 @ 10-12kg" },
+          { "label": "Movilidad", "content": "15-20 min rutina diaria CARs + animal flow" }
+        ]
+      },
+      "meals": {
+        "Joseda": [
+          { "time": "08:00", "name": "Avena con plátano y whey", "detail": "80g avena · 10g chía · 30g whey · 120g plátano · 200ml leche" },
+          { "time": "11:00", "name": "Yogur griego con nueces y arándanos", "detail": "170g yogur 0% · 15g nueces · 80g arándanos" },
+          { "time": "14:00", "name": "Pollo plancha con arroz integral", "detail": "180g pollo · 80g arroz · 200g verduras · 10ml AOVE" },
+          { "time": "17:00", "name": "Tostada integral con pavo y plátano", "detail": "2 rebanadas · 60g pavo · 90g plátano" },
+          { "time": "20:00", "name": "Salmón con boniato y whey", "detail": "150g salmón · 180g boniato · 150g ensalada · 10ml AOVE · 30g whey" }
+        ],
+        "Irene": [
+          { "time": "08:00", "name": "Avena con plátano y media dosis whey", "detail": "40g avena · 10g chía · 15g whey · 80g plátano · 150ml leche" },
+          { "time": "11:00", "name": "Yogur griego con altramuces y arándanos", "detail": "170g yogur 0% · 80g altramuces · 80g arándanos" },
+          { "time": "14:00", "name": "Pollo plancha con arroz integral reducido", "detail": "150g pollo · 45g arroz · 200g verduras · 8ml AOVE" },
+          { "time": "17:00", "name": "Tostada integral con pavo y manzana", "detail": "1 rebanada · 50g pavo · manzana" },
+          { "time": "20:00", "name": "Salmón con boniato reducido", "detail": "130g salmón · 100g boniato · 200g ensalada · 8ml AOVE" }
+        ]
+      }
+    },
+    "mar": {
+      "focus": "HYROX BOX",
+      "diet_Joseda": "entreno",
+      "diet_Irene": "perdida_grasa",
+      "workout": {
+        "type": "HYROX · WOD",
+        "title": "Sesión programada del box",
+        "blocks": [
+          { "label": "Calentamiento", "content": "Movilidad + activación (15-20 min rutina diaria)" },
+          { "label": "WOD", "content": "Estaciones HYROX + carrera · seguir programación del box" },
+          { "label": "Vuelta a calma", "content": "Estiramientos + respiración diafragmática" }
+        ]
+      },
+      "meals": {
+        "Joseda": [
+          { "time": "08:00", "name": "Avena con fresas y whey", "detail": "80g avena · 10g chía · 30g whey · 100g fresas · 200ml leche" },
+          { "time": "11:00", "name": "2 huevos cocidos + altramuces", "detail": "2 huevos · 80g altramuces" },
+          { "time": "14:00", "name": "Pavo con pasta integral", "detail": "200g pavo · 90g pasta · 80g tomate · 10g parmesano" },
+          { "time": "17:00", "name": "Tortitas de arroz con crema cacahuete", "detail": "4 tortitas · 15g crema cacahuete · 2 dátiles" },
+          { "time": "20:00", "name": "Revuelto de huevos con arroz y whey", "detail": "3 huevos+2 claras · 150g espinacas · 60g arroz · 8ml AOVE · 30g whey" }
+        ],
+        "Irene": [
+          { "time": "08:00", "name": "Avena con fresas y media dosis whey", "detail": "40g avena · 10g chía · 15g whey · 100g fresas · 150ml leche" },
+          { "time": "11:00", "name": "1 huevo cocido + altramuces + arándanos", "detail": "1 huevo · 80g altramuces · 60g arándanos" },
+          { "time": "14:00", "name": "Pavo con pasta integral reducida", "detail": "160g pavo · 50g pasta · 80g tomate · 5g parmesano" },
+          { "time": "17:00", "name": "Tortitas de arroz con pavo y manzana", "detail": "2 tortitas · 40g pavo · manzana" },
+          { "time": "20:00", "name": "Revuelto de huevos con espinacas", "detail": "2 huevos+2 claras · 150g espinacas · 5ml AOVE" }
+        ]
+      }
+    },
+    "mie": {
+      "focus": "FUERZA PULL (GYM)",
+      "diet_Joseda": "entreno",
+      "diet_Irene": "perdida_grasa",
+      "workout": {
+        "type": "STRENGTH · HIPERTROFIA",
+        "title": "Pull: Espalda + Bíceps",
+        "blocks": [
+          { "label": "Dominadas lastradas", "content": "4×6-8 · corporal / +5-10kg · agarre prono" },
+          { "label": "DB Bent Over Row", "content": "4×10-12 @ 14-16kg · excéntrica 3 seg" },
+          { "label": "DB Single Arm Row", "content": "3×10-12 @ 16-18kg · rango completo" },
+          { "label": "DB Reverse Fly", "content": "3×15 @ 6-8kg · salud de hombro" },
+          { "label": "DB Shrug", "content": "3×12-15 @ 16-20kg · pausa 2 seg arriba" },
+          { "label": "DB Curl Bíceps", "content": "3×10-12 @ 10-12kg · excéntrica 3 seg" },
+          { "label": "DB Curl Martillo", "content": "3×12 @ 10-12kg · drop set última serie" },
+          { "label": "Movilidad", "content": "15-20 min rutina diaria" }
+        ]
+      },
+      "meals": {
+        "Joseda": [
+          { "time": "08:00", "name": "Avena con manzana y whey", "detail": "80g avena · 10g chía · 30g whey · 150g manzana · 200ml leche" },
+          { "time": "11:00", "name": "Yogur griego con almendras y miel", "detail": "170g yogur · 15g almendras · 10g miel" },
+          { "time": "14:00", "name": "Ternera con boniato y brócoli", "detail": "180g ternera · 200g boniato · 200g brócoli · 10ml AOVE" },
+          { "time": "17:00", "name": "Wrap integral con jamón serrano", "detail": "40g wrap · 40g jamón · rúcula · cherry" },
+          { "time": "20:00", "name": "Gambas con quinoa y whey", "detail": "200g gambas · 60g quinoa · 150g ensalada · 8ml AOVE · 30g whey" }
+        ],
+        "Irene": [
+          { "time": "08:00", "name": "Avena con manzana y media dosis whey", "detail": "40g avena · 10g chía · 15g whey · 100g manzana · 150ml leche" },
+          { "time": "11:00", "name": "Yogur griego con altramuces", "detail": "170g yogur · 80g altramuces" },
+          { "time": "14:00", "name": "Ternera con boniato reducido", "detail": "140g ternera · 120g boniato · 200g brócoli · 8ml AOVE" },
+          { "time": "17:00", "name": "Wrap integral reducido", "detail": "40g wrap · 30g jamón · rúcula · cherry" },
+          { "time": "20:00", "name": "Gambas con quinoa reducida", "detail": "180g gambas · 30g quinoa · 200g ensalada · 5ml AOVE" }
+        ]
+      }
+    },
+    "jue": {
+      "focus": "HYROX BOX",
+      "diet_Joseda": "entreno",
+      "diet_Irene": "perdida_grasa",
+      "workout": {
+        "type": "HYROX · WOD",
+        "title": "Sesión programada del box",
+        "blocks": [
+          { "label": "Calentamiento", "content": "Movilidad + activación (15-20 min rutina diaria)" },
+          { "label": "WOD", "content": "Estaciones HYROX + carrera · seguir programación del box" },
+          { "label": "Vuelta a calma", "content": "Estiramientos + respiración diafragmática" }
+        ]
+      },
+      "meals": {
+        "Joseda": {
+          "morning": "Avena 80g, chía 10g, whey 30g, plátano 120g, leche 200ml",
+          "mid": "Yogur griego 170g, nueces 15g, arándanos 80g",
+          "lunch": "Merluza 200g, arroz 80g, pimientos 150g, AOVE 10ml",
+          "snack": "Tostada 2reb, pavo 50g, plátano 90g",
+          "dinner": "Salmón 150g, patata 180g, ensalada 150g, AOVE 10ml, whey 30g"
+        },
+        "Irene": {
+          "morning": "Avena 40g, chía 10g, whey 15g, plátano 80g, leche 150ml",
+          "mid": "Yogur griego 170g, altramuces 80g, arándanos 80g",
+          "lunch": "Merluza 170g, arroz 45g, pimientos 150g, AOVE 8ml",
+          "snack": "Tostada 1reb, pavo 50g, manzana",
+          "dinner": "Salmón 130g, patata 100g, ensalada 200g, AOVE 8ml"
+        }
+      }
+    },
+    "vie": {
+      "focus": "FUERZA PIERNAS (GYM)",
+      "diet_Joseda": "entreno",
+      "diet_Irene": "perdida_grasa",
+      "workout": {
+        "type": "STRENGTH · HIPERTROFIA",
+        "title": "Piernas: Cuádriceps + Isquios + Glúteo + Gemelos",
+        "blocks": [
+          { "label": "DB Goblet Squat", "content": "4×10-12 @ 20-24kg · excéntrica 3 seg · profundidad máxima" },
+          { "label": "DB Bulgarian Split Squat", "content": "4×8-10 c/pierna @ 12-14kg · rodilla delantera controlada" },
+          { "label": "DB Romanian Deadlift", "content": "4×10-12 @ 14-16kg · espalda neutra" },
+          { "label": "DB Hip Thrust", "content": "4×12-15 @ 20-24kg · apretar glúteo 2 seg" },
+          { "label": "DB Walking Lunges", "content": "3×12 c/pierna @ 12-14kg · paso largo, rodilla al suelo" },
+          { "label": "DB Calf Raise", "content": "4×15-20 @ 14-16kg · pausa 1 seg arriba" },
+          { "label": "Movilidad", "content": "15-20 min énfasis cadera y tobillos" }
+        ]
+      },
+      "meals": {
+        "Joseda": {
+          "morning": "Avena 80g, chía 10g, whey 30g, fresas 100g, leche 200ml",
+          "mid": "2 huevos cocidos, altramuces 80g, arándanos 80g",
+          "lunch": "Pollo 180g, pasta 90g, calabacín+berenjena 200g, AOVE 10ml",
+          "snack": "Tostada 2reb, pavo 60g, plátano 90g",
+          "dinner": "Ternera 180g, boniato 180g, ensalada 150g, AOVE 10ml, whey 30g"
+        },
+        "Irene": {
+          "morning": "Avena 40g, chía 10g, whey 15g, fresas 100g, leche 150ml",
+          "mid": "1 huevo cocido, altramuces 80g, arándanos 80g",
+          "lunch": "Pollo 150g, pasta 50g, calabacín+berenjena 200g, AOVE 8ml",
+          "snack": "Tostada 1reb, pavo 50g, manzana",
+          "dinner": "Ternera 140g, boniato 100g, ensalada 200g, AOVE 8ml"
+        }
+      }
+    },
+    "sab": {
+      "focus": "CARRERA + CORE",
+      "diet_Joseda": "suave",
+      "diet_Irene": "perdida_grasa",
+      "workout": {
+        "type": "RUNNING · AERÓBICO",
+        "title": "Progresiva o intervalos",
+        "blocks": [
+          { "label": "Opción A", "content": "15min @4:40 → 10min @4:15 → 10min @4:00/km" },
+          { "label": "Opción B", "content": "10min calent. + 6×1km @3:55 con 1:30 rec. + 5min vuelta calma" },
+          { "label": "Core", "content": "4 rondas sin descanso: plancha 45\" + 15 V-ups + 20 russian twists + 10 ab wheel + 30\" plancha lateral c/lado" }
+        ]
+      },
+      "meals": {
+        "Joseda": {
+          "morning": "Avena 70g, chía 10g, whey 30g, plátano 120g, leche 200ml",
+          "mid": "Yogur griego 170g, almendras 15g",
+          "lunch": "Lubina 200g, arroz 70g, pimientos 150g, AOVE 10ml",
+          "snack": "Pan integral 1reb, jamón serrano 40g, tomate cherry",
+          "dinner": "Tortilla 3h+champiñón 50g+jamón 30g, ensalada 200g, AOVE 8ml"
+        },
+        "Irene": {
+          "morning": "Avena 40g, chía 10g, whey 15g, plátano 80g, leche 150ml",
+          "mid": "Yogur griego 170g, altramuces 80g",
+          "lunch": "Lubina 160g, arroz 40g, pimientos 150g, AOVE 8ml",
+          "snack": "Pan integral 1reb, jamón serrano 30g, tomate cherry",
+          "dinner": "Tortilla 2h+1cl+champiñón 50g+jamón 25g, ensalada 200g, AOVE 5ml"
+        }
+      }
+    },
+    "dom": {
+      "focus": "MOVILIDAD COMPLETA · DESCANSO ACTIVO",
+      "diet_Joseda": "suave",
+      "diet_Irene": "perdida_grasa",
+      "workout": {
+        "type": "GROUND + MOVILIDAD",
+        "title": "Sesión intensiva de movilidad (40-50 min)",
+        "blocks": [
+          { "label": "Calentamiento", "content": "CARs completos: cuello, hombros, codos, muñecas, cadera, rodillas, tobillos · 5 reps c/dirección" },
+          { "label": "Movilidad cadera", "content": "90/90 rotaciones (2min) · sentadilla profunda sostenida (2min) · pigeon pose (1.5min c/lado) · frog stretch (2min) · pancake (1.5min)" },
+          { "label": "Animal flow", "content": "4-5 rondas: beast hold → beast reach → crab reach → scorpion → sit-through → frogger → ape reach · rolling patterns" },
+          { "label": "Columna y hombros", "content": "Cat-cow (2min) · rotaciones torácicas (2min c/lado) · wall slides (2min) · colgarse barra 1min pasivo + 1min activo" },
+          { "label": "Vuelta a calma", "content": "Respiración diafragmática 4-4-6 (10 ciclos) · body scan" }
+        ]
+      },
+      "meals": {
+        "Joseda": {
+          "morning": "Avena 60g, chía 10g, whey 30g, fresas 100g, leche 200ml",
+          "mid": "2 huevos cocidos, aguacate 50g, tostada 1reb",
+          "lunch": "Lomo cerdo ibérico 180g, lentejas 80g, ensalada 250g, AOVE 10ml",
+          "snack": "Yogur griego 170g, nueces 20g, canela",
+          "dinner": "Revuelto 3h+100g gambas+100g espinacas, pan 1reb, AOVE 8ml"
+        },
+        "Irene": {
+          "morning": "Avena 35g, chía 10g, whey 15g, fresas 100g, leche 150ml",
+          "mid": "2 huevos cocidos, aguacate 40g, altramuces 60g",
+          "lunch": "Lomo cerdo ibérico 140g, lentejas 60g, ensalada 250g, AOVE 8ml",
+          "snack": "Yogur griego 170g, nueces 10g, canela",
+          "dinner": "Revuelto 2h+1cl+100g gambas+100g espinacas, AOVE 5ml"
+        }
+      }
+    }
+  },
+  "supplements": {
+    "Joseda": {
+      "whey": "1 scoop desayuno siempre + 2º scoop post-entreno (lun, mar, mié, jue, vie) · sáb/dom 1 scoop",
+      "zinc": "25mg zinc quelado + 1mg cobre con almuerzo o cena",
+      "linaza": "8-10g linaza molida en desayuno (opcional)"
+    },
+    "Irene": {
+      "whey": "Media scoop en desayuno todos los días",
+      "linaza": "8-10g linaza molida en desayuno (opcional)"
+    },
+    "hidratacion": {
+      "Joseda": "2.5-3L agua/día",
+      "Irene": "2L agua/día min"
+    }
+  },
+  "notas_generales": {
+    "horarios": "Merienda = pre-entreno (17h) · Cena = post-entreno (20h)",
+    "pesos": "Todos los pesos en crudo/seco",
+    "intercambiables": "Alimentos intercambiables por grupo (ej. pollo por pavo o ternera)",
+    "hambre_Irene": "+ verdura, +50g aguacate, + altramuces · nunca recortar proteína",
+    "altramuces": "Irene 80g media mañana · enjuagar antes",
+    "progresion_fuerza": "Ciclos de 6-8 semanas: semanas 1-2 (4×10-12 peso base), 3-4 (4×8-10 PB+2kg), 5-6 (5×6-8 PB+4kg), 7-8 (reset con nuevo PB)",
+    "tempo": "3-1-1 (3 seg bajada, 1 pausa, 1 subida) · excéntrica lenta clave para hipertrofia",
+    "descanso": "7-8h sueño mínimo · el músculo crece descansando",
+    "movilidad_diaria": "15-20 min no negociables · CARs + animal flow + estiramientos profundos"
+  }
+}
