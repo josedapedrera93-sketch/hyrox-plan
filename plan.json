@@ -1,0 +1,114 @@
+{
+  "version": "2026-W18",
+  "phase": "COMP PREP",
+  "macros": {
+    "entreno":  { "kcal": 2850, "p": 175, "c": 340, "g": 75 },
+    "descanso": { "kcal": 2350, "p": 175, "c": 220, "g": 70 }
+  },
+  "plan": {
+    "lun": {
+      "focus": "CARRERA",
+      "diet": "entreno",
+      "workout": {
+        "type": "RUNNING · INTERVALOS",
+        "title": "Series 1k a ritmo objetivo",
+        "blocks": [
+          { "label": "Calentamiento", "content": "15 min trote suave + movilidad cadera/tobillo" },
+          { "label": "Principal",     "content": "6 × 1000 m @ 4:00/km · descanso 90s trote" },
+          { "label": "Vuelta a la calma", "content": "10 min trote + estiramientos isquios" }
+        ]
+      }
+    },
+    "mar": {
+      "focus": "BOX · FUERZA",
+      "diet": "entreno",
+      "workout": {
+        "type": "STRENGTH + WOD",
+        "title": "Sentadilla pesada + AMRAP",
+        "blocks": [
+          { "label": "A · Fuerza", "content": "Back squat 5×5 @ 80% (descansos 2-3 min)" },
+          { "label": "B · WOD",    "content": "AMRAP 12': 10 wall balls · 10 burpees over rower · 200m row" },
+          { "label": "Notas",      "content": "Cuidado rodilla: profundidad controlada, sin valgo" }
+        ]
+      }
+    },
+    "mie": {
+      "focus": "HYROX SIM",
+      "diet": "entreno",
+      "workout": {
+        "type": "SIMULACIÓN HYROX",
+        "title": "Estaciones encadenadas",
+        "blocks": [
+          { "label": "Calentamiento", "content": "10 min Echo bike progresivo + activación" },
+          { "label": "Principal",    "content": "4 rondas: 1km run + 50m sled push 75kg + 15 burpee broad jumps" },
+          { "label": "Objetivo",     "content": "Mantener pulso bajo umbral · ritmo run sub 4:15" }
+        ]
+      }
+    },
+    "jue": {
+      "focus": "DESCANSO ACTIVO",
+      "diet": "descanso",
+      "workout": {
+        "type": "RECUPERACIÓN",
+        "title": "Movilidad + zona 2",
+        "blocks": [
+          { "label": "Sesión",    "content": "40 min bici/elíptica zona 2 (FC < 145)" },
+          { "label": "Movilidad", "content": "20 min foam roller + estiramiento cadena posterior" }
+        ]
+      }
+    },
+    "vie": {
+      "focus": "BOX · POTENCIA",
+      "diet": "entreno",
+      "workout": {
+        "type": "POWER + ACCESORIOS",
+        "title": "Push press + tirones",
+        "blocks": [
+          { "label": "A · Técnica",  "content": "Push press 6×3 progresivos hasta pesado del día" },
+          { "label": "B · Accesorio", "content": "4×8 weighted pull-ups · 4×12 walking lunges" },
+          { "label": "C · Core",     "content": "3 rondas: 30s plancha + 15 hollow rocks + 10 V-ups" }
+        ]
+      }
+    },
+    "sab": {
+      "focus": "PAREJA · HYROX",
+      "diet": "entreno",
+      "workout": {
+        "type": "PAIRS WORKOUT",
+        "title": "Sesión con compañero",
+        "blocks": [
+          { "label": "Calentamiento", "content": "10 min remo + activación específica" },
+          { "label": "Principal",     "content": "8 estaciones HYROX en pareja · split estratégico transiciones" },
+          { "label": "Foco",          "content": "Practicar tags y mantener cadencia entre estaciones" }
+        ]
+      }
+    },
+    "dom": {
+      "focus": "DESCANSO",
+      "diet": "descanso",
+      "workout": {
+        "type": "OFF",
+        "title": "Día de descanso completo",
+        "blocks": [
+          { "label": "Recomendado", "content": "Paseo ligero 30-45 min · sauna o baño caliente" },
+          { "label": "Comida",      "content": "Día de menor ingesta · hidratación y proteína mantenida" }
+        ]
+      }
+    }
+  },
+  "meals": {
+    "entreno": [
+      { "time": "07:30", "name": "Avena con plátano y crema cacahuete", "detail": "60g avena · 1 plátano · 20g PB", "you": "+ 30g whey", "irene": "base" },
+      { "time": "11:00", "name": "Yogur griego con frutos rojos", "detail": "200g yogur · 100g frutos · 30g granola", "you": "base", "irene": "base" },
+      { "time": "14:30", "name": "Pollo con arroz y verduras salteadas", "detail": "pechuga + arroz cocido + verdura", "you": "180g pollo / 120g arroz", "irene": "130g pollo / 80g arroz" },
+      { "time": "17:30", "name": "Tostadas con pavo y aguacate", "detail": "2 tostadas pan integral + pavo + 1/2 aguacate", "you": "+ huevo cocido", "irene": "base" },
+      { "time": "21:00", "name": "Salmón al horno con boniato", "detail": "salmón + boniato asado + ensalada", "you": "180g salmón / 200g boniato", "irene": "130g salmón / 150g boniato" }
+    ],
+    "descanso": [
+      { "time": "08:30", "name": "Tortilla francesa con aguacate", "detail": "3 huevos + 1/2 aguacate + tomate", "you": "base", "irene": "2 huevos" },
+      { "time": "12:00", "name": "Manzana y puñado de almendras", "detail": "1 manzana + 25g almendras", "you": "base", "irene": "base" },
+      { "time": "14:30", "name": "Lentejas con verduras", "detail": "150g lentejas cocidas + sofrito", "you": "+ 100g pollo", "irene": "+ 70g pollo" },
+      { "time": "20:30", "name": "Pavo a la plancha con ensalada completa", "detail": "pechuga pavo + ensalada con queso fresco", "you": "180g pavo", "irene": "130g pavo" }
+    ]
+  }
+}
